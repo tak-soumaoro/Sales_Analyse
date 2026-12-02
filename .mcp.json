@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "sqlserver": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/RichardHan/mssql_mcp_server.git@89e2a6d170fd7ff65f5d48cd047bcb5b5390a288",
+        "--with",
+        "mcp>=1.0.0,<2.0.0",
+        "mssql_mcp_server"
+      ],
+      "env": {
+        "MSSQL_SERVER": "SAGE-SRV\\SAGE100",
+        "MSSQL_PORT": "1433",
+        "MSSQL_DATABASE": "DREAM_",
+        "MSSQL_WINDOWS_AUTH": "true"
+      },
+      "tools": [
+        "query",
+        "list_tables"
+      ]
+    }
+  }
+}
