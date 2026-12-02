@@ -17,8 +17,7 @@
         "MSSQL_WINDOWS_AUTH": "true"
       },
       "tools": [
-        "query",
-        "list_tables"
+        "query"
       ]
     }
   }
